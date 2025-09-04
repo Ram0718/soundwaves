@@ -1,0 +1,163 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.container{
+   
+    height: 400px;
+    width: 300px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+   
+    
+}
+.c1{
+    
+    background-color: aliceblue;
+    width: 8px;
+    height: 70px;
+    animation-name:cc1 ;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-delay: 0.5s;
+    border-radius: 10px;
+}
+.c2{
+    
+    background-color: antiquewhite;
+    width: 8px;
+    height: 90px;
+        animation-name:cc2 ;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    border-radius: 10px;
+}
+.c3{
+    
+    background-color: aqua;
+    width: 8px;
+    height: 60px;
+        animation-name:cc3 ;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-delay: 0.5s;
+    border-radius: 10px;
+}
+.c4{
+    
+    background-color: aquamarine;
+    width: 7px;
+    height: 90px;
+        animation-name:cc4 ;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    border-radius: 10px;
+}
+.c5{
+  
+    background-color: azure;
+    width: 8px;
+    height: 50px;
+        animation-name:cc5 ;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-delay: 0.5s;
+    border-radius: 10px;
+}
+.c6{
+  
+    background-color: beige;
+    width: 8px;
+    height: 90px;
+        animation-name:cc6 ;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    border-radius: 10px;
+}
+.c7{
+   background-color: blanchedalmond;
+    width: 7px;
+    height: 80px;
+        animation-name:cc7 ;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-delay: 0.5s;
+    border-radius: 10px;
+}
+/* .c8{
+    border: 2px solid red;
+    background-color: black;
+    width: 8px;
+    height: 90px;
+        animation-name:cc8 ;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    border-radius: 10px;
+} */
+.c9{
+   background-color: lightblue;
+    width: 8px;
+    height: 70px;
+    animation-name:cc9 ;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-delay: 0.5s;
+    border-radius: 10px;
+}
+.c10{
+    background-color: lightcoral;
+    width: 8px;
+    height: 77px;
+        animation-name:cc10 ;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    border-radius: 10px;
+}
+@keyframes cc1 {
+     0%, 100% { height: 20px; }
+      50%      { height: 80px; }
+}
+@keyframes cc2 {
+     0%, 100% { height: 20px; }
+      50%      { height: 80px; }
+}
+@keyframes cc3 {
+     0%, 100% { height: 20px; }
+      50%      { height: 80px; }
+}
+@keyframes cc4 {
+       0%, 100% { height: 20px; }
+      50%      { height: 80px; }
+}
+@keyframes cc5 {
+       0%, 100% { height: 20px; }
+      50%      { height: 80px; }
+}
+@keyframes cc6 {
+     0%, 100% { height: 20px; }
+      50%      { height: 80px; }
+}
+
+@keyframes cc7 {
+      0%, 100% { height: 20px; }
+      50%      { height: 80px; } 
+    }
+}
+@keyframes cc8 {
+     0%, 100% { height: 20px; }
+      50%      { height: 80px; }
+}
+@keyframes cc9 {
+     0%, 100% { height: 20px; }
+      50%      { height: 80px; }
+}
+@keyframes cc10 {
+     0%, 100% { height: 20px; }
+      50%      { height: 80px; }
+}
+
+
